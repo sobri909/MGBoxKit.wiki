@@ -87,3 +87,11 @@ MGTableBoxStyled is a thin wrapper of MGTableBox, which in turn is a thin wrappe
 Additionally, MGLineStyled is a thin wrapper of MGLine, providing some minimum default content styling.
 
 See the [Tables and Grids Guide](Tables%20and%20Grids%20Guide.html) for discussion and examples of how to make custom table section styles.
+
+## Subclassing Tips
+
+While `MGLine` and `MGScrollView` rarely need subclassing, it's often useful to subclass `MGBox` when building things like items in a grid container, or for any generic views that you might want to layout using `MGLayoutBox` layout rules (eg margins, zIndex, etc).
+
+All `MGBox` and `MGLine` instances call `setup` from `initWithFrame:` and `initWithCoder:`, thus making it a good location to apply any custom styling such as margins, padding, text and background colours, fonts, etc. You should probably call `[super setup]` in here.
+
+Additionally you might want to override the standard `layout` method, if you want to perform tasks before or after layout. You should almost certainly call `[super layout]` in your custom layout method.
