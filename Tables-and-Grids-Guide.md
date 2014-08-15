@@ -28,7 +28,7 @@ MGBox *container = [MGBox boxWithSize:self.view.size];
 
 For small static tables and grids the easiest approach is to create and add box objects to a container's [boxes](-[MGLayoutBox boxes]) array, then call the container's [layout](-[MGLayoutBox layout]) or [layoutWithDuration:completion:](-[MGScrollView layoutWithDuration:completion:]) method.
 
-### Add Some Rows
+### Add A Header Row
 
 ```objc
 MGLine *header = [MGLine lineWithSize:(CGSize){320, 40}];
@@ -37,6 +37,8 @@ header.padding = UIEdgeInsetsMake(0, 16, 0, 16);
 header.leftItems = (id)@"This is a Heading";
 [scroller.boxes addObject:header];
 ```
+
+### Add Some Content Rows
 
 ```objc
 for (int i = 0; i < 10; i++) {
@@ -47,6 +49,8 @@ for (int i = 0; i < 10; i++) {
     [scroller.boxes addObject:row];
 }
 ```
+
+### Layout With Animation
 
 ```objc
 [scroller layoutWithDuration:0.3 completion:nil];
