@@ -8,6 +8,6 @@ If you are familiar with CSS you will find the **MGBoxKit** box model mostly fam
 
 In CSS, the box's `width` and `height` specify the dimensions of the inner content area, inside the padding. However in **MGBoxKit**'s box model, the box's `size` (thus `width` and `height`) is between the box's padding and margins. Thus padding acts as an inset from the `size`, reducing the available content area, and margin acts as an external buffer, extending the box's footprint behind its given `size`.
 
-The convenience getters, `innerWidth` and `innerHeight` 
+The convenience getters, `innerWidth` and `innerHeight` return the available content area, ie `size` minus the `padding`.
 
 ![](http://www.bigpaua.com/MGBoxKit/docs/docs/guides/BoxModel.png)
