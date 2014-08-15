@@ -59,3 +59,13 @@ While `MGLine` and `MGScrollView` rarely need subclassing, it's often useful to 
 All `MGBox` and `MGLine` instances call `setup` from `initWithFrame:` and `initWithCoder:`, thus making it a good location to apply any custom styling such as margins, padding, text and background colours, fonts, etc. You should probably call `[super setup]` in here.
 
 Additionally you might want to override the standard `layout` method, if you want to perform tasks before or after layout. You should almost certainly call `[super layout]` in your custom layout method.
+
+## The Difference Between 'boxes' and 'subviews'
+
+This distinction can present an occasional trap. When `layout` or `layoutWithDuration:completion:` are called, the layout engine only applies `MGLayoutBox` layout rules to boxes in the container's `boxes` array. All other views in `subviews` will simply be ignored, with no `MGBox` style layout rules applied (their `zIndex` will be treated as `0`).
+
+All `MGBoxes` that are subviews but are not in `boxes` will be removed during layout. Any `MGBoxes` in `boxes` that are not yet subviews will be added as subviews.
+
+So as a general rule of thumb, put `MGBoxes` into `boxes`, everything else into `subviews`, then call one of the `layout` methods when you're done. As long as you stick to that, you won't get tripped up.
+
+Note that if you are using a `boxProvider`, the `boxes` array is ignored and all boxes are expected to come from the container's `boxProvider` instead. See the [Tables and Grids Guide](Tables-and-Grids-Guide) for more details.
