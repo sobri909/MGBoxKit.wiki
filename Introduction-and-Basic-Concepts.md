@@ -1,4 +1,4 @@
-**MGBoxKit** is an iOS toolkit designed to simplify the code required to lay out views and manage user interaction. For layout it provides positioning properties similar to those found in CSS, such as margins, padding, and zIndex. Interaction events are handled through a lightweight, blocks based API. **MGBoxKit** also functions as a replacement for `UITableView` and `UICollectionView`.
+**MGBoxKit** is an iOS toolkit designed to simplify the code required to lay out views and manage user interaction. For layout it provides positioning properties similar to those found in CSS, such as margins, padding, and zIndex. **MGBoxKit** also functions as a replacement for `UITableView` and `UICollectionView`. Interaction events are handled through a lightweight, blocks based API. 
 
 ## CSS-like Layout Features
 
