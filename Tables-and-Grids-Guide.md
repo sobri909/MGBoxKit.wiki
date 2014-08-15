@@ -2,10 +2,6 @@
 
 An example of a small table might be your app's settings view, with rows for changing various preferences, account management, etc. An example of a large table might be your app's main view that shows a long, dynamic list of items fetched from a server. Think something like Facebook's newsfeed or a Twitter stream.
 
-The reason for two separate APIs should be recognisable to anyone who has tried to use `UITableView` for a small table and found it overly awkward and troublesome for something that should be simple and quick. For many tables you don't need all that API bloat, and it just gets in the way.
-
-The large table API also attempts to be easier and less cumbersome than the `UITableView` / `UICollectionView` equivalents, though given the need for box reuse and offscreen culling, most of the same requirements exist and the concepts should feel familiar.
-
 ## Basics
 
 All tables and grids require an [MGBox](MGBox) or [MGScrollView](MGScrollView) container and [MGLayoutBox](MGLayoutBox) content items (eg [MGBox](MGBox), [MGLine](MGLine)). Think of it as similar to creating a `UIScrollView` and adding subviews, with the main difference being that you add the content items to [boxes](-[MGLayoutBox boxes]) instead of to `subviews`.
