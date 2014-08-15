@@ -4,7 +4,7 @@ An example of a small table might be your app's settings view, with rows for cha
 
 ## Basics
 
-All tables and grids require an <MGBox> or `MGScrollView` container and `MGLayoutBox` content items (eg `MGBox`, `MGLine`. Think of it as similar to creating a `UIScrollView` and adding subviews, with the main difference being that you add the content items to `boxes` instead of to `subviews`.
+All tables and grids require an `MGBox` or `MGScrollView` container and `MGLayoutBox` content items (eg `MGBox`, `MGLine`. Think of it as similar to creating a `UIScrollView` and adding subviews, with the main difference being that you add the content items to `boxes` instead of to `subviews`.
 
 #### Scrollable Container
 
