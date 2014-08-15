@@ -22,7 +22,7 @@ All tables and grids require an [MGBox](MGBox) or [MGScrollView](MGScrollView) c
 
 ## Small Table API
 
-For small static tables and grids the easiest approach is to create and add box objects to a container's [boxes](-[MGLayoutBox boxes]) array, then call the container's [layout](-[MGLayoutBox layout]) or [layoutWithSpeed:completion:](-[MGScrollView layoutWithSpeed:completion:]) method. 
+For small static tables and grids the easiest approach is to create and add box objects to a container's [boxes](-[MGLayoutBox boxes]) array, then call the container's [layout](-[MGLayoutBox layout]) or [layoutWithDuration:completion:](-[MGScrollView layoutWithDuration:completion:]) method. 
 
 ## Large Table API
 
