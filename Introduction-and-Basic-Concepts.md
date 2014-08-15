@@ -40,9 +40,9 @@ Individual boxes in the grid have adjustable margins for each edge, and the cont
 
 ### Boxes
 
-The MGLayoutBox protocol is the core interface of **MGBoxKit**, defining the layout and interaction features common to MGBox, MGLine, MGScrollView, and their derivatives. The base class, MGBox, is a thin wrapper around `UIView`, and can be used in place of `UIView` in almost any situation.
+The `MGLayoutBox` protocol is the core interface of **MGBoxKit**, defining the layout and interaction features common to `MGBox`, `MGLine`, `MGScrollView`, and their derivatives. The base class, `MGBox`, is a thin wrapper around `UIView`, and can be used in place of `UIView` in almost any situation.
 
-To distinguish between plain `UIView` instances and views that implement MGLayoutBox, the latter are referred to as **boxes**, while all views that are not part of **MGBoxKit** are referred to simply as **views**. When you see the word **box**, you can think of it as shorthand for "a view that implements the MGLayoutBox protocol", or simply "an **MGBoxKit** view".
+To distinguish between plain `UIView` instances and views that implement `MGLayoutBox`, the latter are referred to as **boxes**, while all views that are not part of **MGBoxKit** are referred to as **views**. When you see the word **box**, you can think of it as shorthand for "a view that implements the `MGLayoutBox` protocol", or simply "an **MGBoxKit** view".
 
 ### Lines
 
