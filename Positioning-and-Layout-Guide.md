@@ -10,4 +10,4 @@ In CSS, the box's `width` and `height` specify the dimensions of the inner conte
 
 The convenience getters, `innerWidth` and `innerHeight` 
 
-![](BoxModel.png)
+![](http://www.bigpaua.com/MGBoxKit/docs/docs/guides/BoxModel.png)
