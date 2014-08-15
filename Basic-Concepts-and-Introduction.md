@@ -30,8 +30,6 @@ There is also built in support for lightweight markup (similar to Markdown), all
 
 Table rows accept arbitrary arrays of `UIView`, `NSString`, and `UIImage` objects for their left, middle, and right contents. Font, colour, and line height properties are provided for text styling. Content item spacing, positioning, and alignment can be adjusted with a selection of per row properties.
 
-See the [Tables and Grids Guide](Tables-and-Grids-Guide) for further discussion.
-
 ## MGBoxKit vs UICollectionView
 
 Every **MGBoxKit** box has a child box layout strategy property which can be switched between table and grid. The grid layout strategy is similar to CSS's `float:left`, but without the float clear hassles.
@@ -39,8 +37,6 @@ Every **MGBoxKit** box has a child box layout strategy property which can be swi
 While `UICollectionView` provides an advanced, flexible layout engine, capable of a wide and configurable variety of layout strategies, it comes at the price of greater code complexity. An **MGBoxKit** grid layout can be achieved in one line of code.
 
 Individual boxes in the grid have adjustable margins for each edge, and the container box has adjustable padding. All box adding, removing, and reordering can be animated.
-
-See the [Tables and Grids Guide](Tables-and-Grids-Guide) for further discussion.
 
 ## Terminology
 
