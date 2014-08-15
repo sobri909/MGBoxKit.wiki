@@ -69,12 +69,3 @@ All `MGBoxes` that are subviews but are not in `boxes` will be removed during la
 So as a general rule of thumb, put `MGBoxes` into `boxes`, everything else into `subviews`, then call one of the `layout` methods when you're done. As long as you stick to that, you won't get tripped up.
 
 Note that if you are using a `boxProvider`, the `boxes` array is ignored and all boxes are expected to come from the container's `boxProvider` instead. See the [Tables and Grids Guide](Tables-and-Grids-Guide) for more details.
-
-## MGLine
-
-`MGLine` is designed to allow easy creation of table rows. Although `MGLine` is an `MGBox` subclass, it differs in that it sources its content views from `leftItems`, `middleItems`, and `rightItems` instead of `boxes`. The items arrays can contain `NSString`, `NSAttributedString`, `UIImage`, and `UIView` instances.
-
-```objc
-line.leftItems = (id)@"a string";
-line.rightItems = @[[UIImage imageNamed:@"leaf"], [[UISwitch] alloc] init]];
-```
