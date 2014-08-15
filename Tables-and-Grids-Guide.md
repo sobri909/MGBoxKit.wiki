@@ -69,4 +69,4 @@ scroller.contentLayoutMode = MGLayoutGridStyle;
 
 For large or dynamic data sets you should use the `boxProvider` approach, which supports box reuse and offscreen culling. When using a `boxProvider` you do not add boxes directly to the container's `boxes`. Instead boxes are created on demand by the scroller's `boxProvider`, similar to the approaches taken by `UITableViewDataSource` and `UICollectionViewDataSource`.
 
-See [MGBoxProvider](http://cocoadocs.org/docsets/MGBoxKit/5.0.3/Classes/MGBoxProvider.html) for examples of how to configure a box provider.
+See the `MGBoxProvider` interface reference in the [API docs](http://cocoadocs.org/docsets/MGBoxKit) for examples of how to configure a box provider.
