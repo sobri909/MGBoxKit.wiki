@@ -1,7 +1,5 @@
 **MGBoxKit** provides layout engines for tables and grids and two content providing APIs, one suitable for small tables and one suitable for large. The small table API is quick and easy to use and most suitable for static tables or dynamic tables with small data sets. For larger data sets it's most appropriate to use the dynamic API which supports box reuse and offscreen culling.
 
-An example of a small table might be your app's settings view, with rows for changing various preferences, account management, etc. An example of a large table might be your app's main view that shows a long, dynamic list of items fetched from a server. Think something like Facebook's newsfeed or a Twitter stream.
-
 ## Basics
 
 All tables and grids require an `MGBox` or `MGScrollView` container and `MGLayoutBox` content items (eg `MGBox`, `MGLine`. Think of it as similar to creating a `UIScrollView` and adding subviews, with the main difference being that you add the content items to `boxes` instead of to `subviews`.
@@ -22,7 +20,7 @@ MGBox *container = [MGBox boxWithSize:self.view.size];
 
 ## Small/Static Table API
 
-For small static tables and grids the easiest approach is to create and add box objects to a container's [boxes](-[MGLayoutBox boxes]) array, then call the container's [layout](-[MGLayoutBox layout]) or [layoutWithDuration:completion:](-[MGScrollView layoutWithDuration:completion:]) method.
+For small static tables and grids the easiest approach is to create and add box objects to a container's `boxes` array, then call the container's `layout` or `layoutWithDuration:completion:` method.
 
 #### Add A Header Row
 
