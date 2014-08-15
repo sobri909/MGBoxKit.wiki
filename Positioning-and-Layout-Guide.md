@@ -4,7 +4,7 @@ For child view layout, **MGBoxKit** defaults to a layout algorithm similar to CS
 
 ## The MGLayoutBox Box Model
 
-If you are familiar with CSS layout for web pages, you will find the **MGBoxKit** box model mostly familiar, with some minor differences.
+If you are familiar with CSS you will find the **MGBoxKit** box model mostly familiar, with some minor differences.
 
 In CSS, the box's `width` and `height` specify the dimensions of the inner content area, inside the padding. However in **MGBoxKit**'s box model, the box's `size` (thus `width` and `height`) is between the box's padding and margins. Thus padding acts as an inset from the `size`, reducing the available content area, and margin acts as an external buffer, extending the box's footprint behind its given `size`.
 
