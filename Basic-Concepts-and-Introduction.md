@@ -1,16 +1,14 @@
 ## Introduction
 
-**MGBoxKit** is a general purpose iOS toolkit designed to simplify the code required to lay out views and manage user interaction. For layout it provides positioning properties similar to those found in CSS, such as [margins]([MGLayoutBox margin]), [padding]([MGLayoutBox padding]), and [zIndex]([MGLayoutBox zIndex]). For interaction, events are handled through an extremely lightweight, blocks based API, somewhat similar to the event handling found in [jQuery](http://jquery.com). Where in **jQuery** you might assign a click handler with [click()](http://api.jquery.com/click/), in **MGBoxKit** the same is achieved by assigning a block to [onTap]([MGLayoutBox onTap]).
-
-**MGBoxKit** also functions as a lightweight replacement for `UITableView` and `UICollectionView`, to allow rapid building, modifying, and animating of tables and grids with minimal code, easy customisation, and attractive default styling.
+**MGBoxKit** is an iOS toolkit designed to simplify the code required to lay out views and manage user interaction. For layout it provides positioning properties similar to those found in CSS, such as margins, padding, and zIndex. Interaction events are handled through a lightweight, blocks based API. **MGBoxKit** also functions as a replacement for `UITableView` and `UICollectionView`.
 
 ## CSS-like Layout Features
 
-**MGBoxKit** provides CSS influenced extensions to the standard `UIKit` layout engine, such as [margins]([MGLayoutBox margin]), [padding]([MGLayoutBox padding]), [zIndex]([MGLayoutBox zIndex]), and [fixed positioning]([MGLayoutBox fixedPosition]), as well as some other unique extensions.
+**MGBoxKit** provides CSS influenced extensions to the standard `UIKit` layout engine, such as margins, padding, zIndex, and fixed positioning, as well as some other unique extensions.
 
-For child view layout, **MGBoxKit** defaults to a layout algorithm similar to CSS's `display:block`, with each child box positioned below its previous sibling. There is also a grid style layout algorithm, similar to CSS's `float:left`. And individual child boxes can also optionally exempt themselves from automatic layout, having their position instead defined by their frame origin (thus the same as standard `UIView` positioning). The child box layout strategy is set by the [contentLayoutMode]([MGLayoutBox contentLayoutMode]) property.
+For child view layout, **MGBoxKit** defaults to a layout algorithm similar to CSS's `display:block`, with each child box positioned below its previous sibling. There is also a grid style layout algorithm, similar to CSS's `float:left`. And individual child boxes can also optionally exempt themselves from automatic layout, having their position instead defined by their frame origin (thus the same as standard `UIView` positioning). The child box layout strategy is set by the `contentLayoutMode` property.
 
-See the [Positioning and Layout Guide]() for discussion and examples of how to use the extended layout features.
+See the [Positioning and Layout Guide] for discussion and examples of how to use the extended layout features.
 
 ## Interaction, Observing, and Events
 
