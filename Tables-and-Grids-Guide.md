@@ -59,8 +59,16 @@ for (int i = 0; i < 10; i++) {
 [scroller layout];
 ```
 
+## Grid Layouts
+
+The default layout algorithm places each box below the one before. To use the grid layout algorithm, change the container's `contentLayoutMode`.
+
+```objc
+scroller.contentLayoutMode = MGLayoutGridStyle;
+```
+
 ## Large/Dynamic Table API
 
-For large or dynamic data sets you should use the boxProvider approach, which supports box reuse and offscreen culling. When using a `boxProvider` you do not add boxes directly to the container's [boxes](-[MGLayoutBox boxes]). Instead boxes are created on demand by the scroller's `boxProvider`, similar to the approaches taken by `UITableViewDataSource` and `UICollectionViewDataSource`.
+For large or dynamic data sets you should use the `boxProvider` approach, which supports box reuse and offscreen culling. When using a `boxProvider` you do not add boxes directly to the container's [boxes](-[MGLayoutBox boxes]). Instead boxes are created on demand by the scroller's `boxProvider`, similar to the approaches taken by `UITableViewDataSource` and `UICollectionViewDataSource`.
 
 See [MGBoxProvider](http://cocoadocs.org/docsets/MGBoxKit/5.0.3/Classes/MGBoxProvider.html) for examples of how to configure a box provider.
