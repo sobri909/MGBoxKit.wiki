@@ -8,7 +8,7 @@
 
 For child view layout, **MGBoxKit** defaults to a layout algorithm similar to CSS's `display:block`, with each child box positioned below its previous sibling. There is also a grid style layout algorithm, similar to CSS's `float:left`. And individual child boxes can also optionally exempt themselves from automatic layout, having their position instead defined by their frame origin (thus the same as standard `UIView` positioning). The child box layout strategy is set by the `contentLayoutMode` property.
 
-See the [Positioning and Layout Guide] for discussion and examples of how to use the extended layout features.
+See the [Positioning and Layout Guide]() for discussion and examples of how to use the extended layout features.
 
 ## Interaction, Observing, and Events
 
