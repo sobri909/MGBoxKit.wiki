@@ -86,7 +86,7 @@ MGTableBoxStyled is a thin wrapper of MGTableBox, which in turn is a thin wrappe
 
 Additionally, MGLineStyled is a thin wrapper of MGLine, providing some minimum default content styling.
 
-See the [Tables and Grids Guide](Tables%20and%20Grids%20Guide.html) for discussion and examples of how to make custom table section styles.
+See the [Tables and Grids Guide](Tables-and-Grids-Guide) for discussion and examples of how to make custom table section styles.
 
 ## Subclassing Tips
 
